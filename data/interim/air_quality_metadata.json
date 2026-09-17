@@ -1,0 +1,24 @@
+{
+    "dataset": "MODIS/061/MCD19A2_GRANULES",
+    "period": "2014-2025",
+    "source_variable": "Optical_Depth_055",
+    "main_variable": "aod_055",
+    "best_qa_variable": "aod_055_bestqa",
+    "interpretation": "Higher AOD indicates greater atmospheric aerosol loading; AOD is used as an air-quality proxy and is not interpreted as PM2.5.",
+    "scale_factor": 0.001,
+    "source_spatial_resolution": "approximately 1 km",
+    "analysis_grid": "1 km x 1 km",
+    "qa_filter": {
+        "cloud_mask": "AOD_QA bits 0-2 == 1 (clear)",
+        "surface": "AOD_QA bits 3-4 == 0 (land)",
+        "aod_quality": "AOD_QA bits 8-11 == 0 (best quality)",
+        "physical_range": "0 <= AOD <= 2"
+    },
+    "annual_aggregation": "Mean of quality-filtered MAIAC AOD retrievals",
+    "coverage_measure": "Mean annual count of valid MAIAC retrievals per source pixel within each 1 km grid cell",
+    "minimum_mean_valid_retrievals_main": 10,
+    "high_value_rule": "No AOD observation is removed solely because its AOD value is high.",
+    "grid_count": 19001,
+    "expected_panel_observations": 228012,
+    "wellbeing_direction": "Higher AOD is worse; sign is reversed only during wellbeing-index construction."
+}
