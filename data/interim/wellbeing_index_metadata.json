@@ -1,0 +1,41 @@
+{
+    "index_name": "Satellite-derived Spatial Wellbeing Index",
+    "main_index": "swi_main",
+    "robustness_index": "swi_raw",
+    "economic_prosperity_outcome": "ln_viirs",
+    "economic_prosperity_note": "VIIRS nighttime lights are excluded from the spatial wellbeing index and analysed separately as a proxy for local economic prosperity.",
+    "main_dimensions": {
+        "greenness": "Mean of winsorized and standardized NDVI and EVI",
+        "thermal_comfort": "Negative standardized winsorized summer daytime LST",
+        "air_quality": "Negative standardized winsorized MAIAC AOD"
+    },
+    "winsorization": {
+        "lower_percentile": 1,
+        "upper_percentile": 99,
+        "scope": "Applied symmetrically to NDVI, EVI, summer daytime LST, and AOD before standardization",
+        "limits": {
+            "ndvi": {
+                "p01": 0.31944687292743257,
+                "p99": 0.7589285253480463
+            },
+            "evi": {
+                "p01": 0.18938305032275535,
+                "p99": 0.4988198715459885
+            },
+            "summer_lst_day_c": {
+                "p01": 24.11772986807443,
+                "p99": 38.538846573370044
+            },
+            "aod_055": {
+                "p01": 0.08832254224570771,
+                "p99": 0.14218701669003
+            }
+        }
+    },
+    "standardization": "Pooled z-score standardization across all retained grid-year observations, 2014-2025",
+    "weighting": "Equal weighting across greenness, thermal comfort, and air-quality dimensions",
+    "robustness_note": "swi_raw uses the same conceptual structure without winsorizing the underlying indicators.",
+    "analysis_observations": 227392,
+    "unique_grids": 18981,
+    "years": 12
+}
