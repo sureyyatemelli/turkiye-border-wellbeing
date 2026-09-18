@@ -1,0 +1,9 @@
+Robustness check,Specification,Accessibility measure,β (SE),p,Exact effect (%),Sample,Grids
+Conley bandwidth,25 km,Travel time,-0.056 (0.018),.002,-5.45,Full,"18,919"
+Conley bandwidth,50 km (main),Travel time,-0.056 (0.021),.008,-5.45,Full,"18,919"
+Conley bandwidth,75 km,Travel time,-0.056 (0.022),.012,-5.45,Full,"18,919"
+Accessibility measure,Travel time,Travel time (10 min),-0.056 (0.021),.008,-5.45,Full,"18,919"
+Accessibility measure,Road distance,Road distance (10 km),-0.014 (0.015),.351,-1.42,Full,"18,919"
+Accessibility measure,Euclidean distance,Euclidean distance (10 km),0.025 (0.020),.202,2.57,Full,"18,919"
+Sample trimming,1st–99th percentile,Travel time (10 min),-0.053 (0.019),.004,-5.19,Trimmed,"18,542"
+Spatial subsample,Edirne + Kirklareli,Travel time (10 min),-0.051 (0.023),.029,-4.93,Frontier provinces,"12,719"

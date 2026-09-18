@@ -1,0 +1,5 @@
+Outcome,Linear β (SE),Quadratic β (SE),Wald χ²,Joint p,Turning point (min),Conclusion
+Aggregate SWI,-0.277 (0.227),0.027 (0.019),2.3,.317,,No robust aggregate association
+Greenness,-0.359 (0.256),0.041 (0.021),6.61,.037,43.4,Nonlinear association supported
+Thermal,-0.486 (0.248),0.050 (0.021),6.87,.032,48.2,Nonlinear association supported
+Air quality,0.013 (0.192),-0.012 (0.016),4.95,.084,,Not supported at 5% level

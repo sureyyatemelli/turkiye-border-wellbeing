@@ -1,0 +1,11 @@
+Variable,Level,N,Mean,SD,Min,Median,Max
+Nighttime lights (VIIRS radiance),Grid-year,227028,1.452,4.774,0.071,0.531,400.84
+Log nighttime lights,Grid-year,227028,0.596,0.55,0.068,0.426,5.996
+Satellite Wellbeing Index (SWI),Grid-year,227028,0.001,0.808,-1.986,-0.196,2.513
+NDVI,Grid-year,227028,0.509,0.106,-0.12,0.475,0.817
+EVI,Grid-year,227028,0.313,0.067,-0.029,0.296,0.605
+Summer daytime LST (°C),Grid-year,227028,33.343,3.608,21.877,34.4,42.051
+Aerosol optical depth (AOD),Grid-year,227028,0.114,0.011,0.033,0.113,0.779
+Travel time to nearest border gate (min),Grid,18919,50.234,21.469,0.489,49.097,129.952
+Road distance to nearest border gate (km),Grid,18919,67.202,33.531,0.298,62.144,176.183
+Euclidean distance to nearest border gate (km),Grid,18919,48.073,25.58,0.341,43.697,117.352
