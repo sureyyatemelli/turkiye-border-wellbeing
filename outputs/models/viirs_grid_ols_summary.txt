@@ -1,0 +1,50 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:          mean_ln_viirs   R-squared:                       0.170
+Model:                            OLS   Adj. R-squared:                  0.169
+Method:                 Least Squares   F-statistic:                     149.2
+Date:                Fri, 18 Sep 2026   Prob (F-statistic):               0.00
+Time:                        06:53:52   Log-Likelihood:                -13065.
+No. Observations:               18919   AIC:                         2.618e+04
+Df Residuals:                   18892   BIC:                         2.640e+04
+Df Model:                          26                                         
+Covariance Type:            nonrobust                                         
+======================================================================================================
+                                         coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------
+const                                  0.7344      0.030     24.711      0.000       0.676       0.793
+travel_time_10min                     -0.0560      0.004    -14.068      0.000      -0.064      -0.048
+district_Edirne_Havsa                  0.0466      0.031      1.482      0.138      -0.015       0.108
+district_Edirne_Ipsala                -0.0820      0.031     -2.635      0.008      -0.143      -0.021
+district_Edirne_Kesan                 -0.0061      0.028     -0.221      0.825      -0.061       0.048
+district_Edirne_Lalapasa              -0.1745      0.034     -5.176      0.000      -0.241      -0.108
+district_Edirne_Meric                  0.0476      0.032      1.468      0.142      -0.016       0.111
+district_Edirne_Merkez                 0.1421      0.031      4.632      0.000       0.082       0.202
+district_Edirne_Suleoglu              -0.0952      0.036     -2.618      0.009      -0.166      -0.024
+district_Edirne_Uzunkopru              0.0852      0.027      3.168      0.002       0.032       0.138
+district_Kirklareli_Babaeski           0.2055      0.030      6.924      0.000       0.147       0.264
+district_Kirklareli_Demirkoy          -0.0602      0.029     -2.070      0.038      -0.117      -0.003
+district_Kirklareli_Kofcaz            -0.2060      0.032     -6.511      0.000      -0.268      -0.144
+district_Kirklareli_Luleburgaz         0.3836      0.028     13.603      0.000       0.328       0.439
+district_Kirklareli_Merkez            -0.0727      0.027     -2.685      0.007      -0.126      -0.020
+district_Kirklareli_Pehlivankoy        0.2003      0.056      3.565      0.000       0.090       0.310
+district_Kirklareli_Pinarhisar         0.0173      0.031      0.557      0.578      -0.044       0.078
+district_Kirklareli_Vize               0.0884      0.029      3.078      0.002       0.032       0.145
+district_Tekirdag_Cerkezkoy            0.9398      0.038     24.892      0.000       0.866       1.014
+district_Tekirdag_Corlu                0.9228      0.031     30.118      0.000       0.863       0.983
+district_Tekirdag_Hayrabolu            0.1218      0.029      4.231      0.000       0.065       0.178
+district_Tekirdag_Malkara              0.0647      0.027      2.394      0.017       0.012       0.118
+district_Tekirdag_Marmara-ereglisi     0.9184      0.047     19.731      0.000       0.827       1.010
+district_Tekirdag_Merkez               0.2560      0.028      8.988      0.000       0.200       0.312
+district_Tekirdag_Muratli              0.3818      0.036     10.716      0.000       0.312       0.452
+district_Tekirdag_Saray                0.3217      0.032     10.006      0.000       0.259       0.385
+district_Tekirdag_Sarkoy               0.1236      0.034      3.674      0.000       0.058       0.190
+==============================================================================
+Omnibus:                    12198.739   Durbin-Watson:                   0.544
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):           144783.622
+Skew:                           3.005   Prob(JB):                         0.00
+Kurtosis:                      15.147   Cond. No.                         190.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
