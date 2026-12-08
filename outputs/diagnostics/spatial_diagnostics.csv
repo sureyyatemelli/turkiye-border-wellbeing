@@ -1,0 +1,4 @@
+Outcome,Diagnostic,Value,p_value,Details
+EWI,Residual Moran's I,0.888888,0.001,2014; KNN-8
+ln(1 + VIIRS),Residual Moran's I,0.674948,0.001,2014; KNN-8
+EWI,Joint Wald chi-square,2.299904878211773,0.316651829265042,50-km Conley; df=2; H0: beta_time=beta_time_sq=0
