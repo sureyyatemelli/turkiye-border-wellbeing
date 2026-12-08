@@ -1,0 +1,16 @@
+Item,Value
+Number of grids,18919
+Panel years,2014-2025
+Balanced panel observations,227028
+Accessibility measure,Road travel time to nearest international border crossing
+Travel-time unit in regression,10 minutes
+VIIRS specification,Linear
+EWI specification,Quadratic
+Fixed effects,District; year FE in panel baseline
+Main spatial inference,Conley spatial HAC
+Main Conley cutoff,50 km
+Robustness cutoffs,25 km; 75 km
+Conley kernel,Bartlett
+Spatial diagnostic weights,KNN-8 row-standardized
+VIIRS coefficient interpretation,10-minute increase is associated with approximately 5.45% lower 1 + VIIRS radiance on the exponentiated fitted log scale
+Causal interpretation,No; conditional associations
