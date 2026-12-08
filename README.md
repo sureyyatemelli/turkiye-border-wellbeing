@@ -40,9 +40,11 @@ These terminology updates do not alter the construction of the indicators, the u
 
 ## Data Availability
 
-The processed grid-year dataset used in this project is archived on Zenodo:
+The processed grid-year dataset underlying this study is publicly available through Zenodo.
 
-**DOI:** 
+**DOI:** [Insert Zenodo DOI]
+
+The archived dataset and the analytical notebooks provided in this repository enable the reproduction of the empirical results reported in the manuscript.
 
 ## Reproducibility
 
